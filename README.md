@@ -1,16 +1,63 @@
-## Hi there 👋
+# Hello, I'm Maxwell Ramos
 
-<!--
-**maxwell-g-ramos/maxwell-g-ramos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Telecommunications Professional | Software Engineering Student
 
-Here are some ideas to get you started:
+I have built my career in Telecommunications, working with network operations, infrastructure and critical incident management.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Today, I am expanding my professional journey into Software Engineering, combining my operational experience with software development, automation and data analysis.
+
+I believe technology should solve real-world problems, and this GitHub documents my learning journey, projects and technical evolution.
+
+---
+
+# 🚀 Tech Stack
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=java,spring,python,html,css,git,github,mysql,vscode&theme=dark" />
+
+</p>
+
+---
+
+# 📚 Atualmente estudando
+
+- Java
+- Spring Boot
+- Engenharia de Software
+- Estruturas de Dados
+- Git e GitHub
+- Desenvolvimento de APIs REST
+
+---
+
+# 🎯 Professional Interests
+
+- Telecomunicações e Infraestrutura
+- Desenvolvimento Back-end com Java
+- Spring Boot
+- Automação de Processos
+- Análise de Dados
+- APIs REST
+- Dashboards e Business Intelligence
+
+---
+
+# 🚀 Projetos em destaque
+
+Este repositório reúne projetos que conectam minha experiência em Telecomunicações com Engenharia de Software. Cada projeto representa uma etapa da minha evolução técnica e da aplicação prática de programação para resolver problemas reais.
+
+---
+
+# 🎓 Formação
+
+- Engenharia de Software (em andamento)
+- Gestão da Tecnologia da Informação
+- Aprendizado contínuo em Java, Spring Boot e Desenvolvimento Back-end
+
+---
+
+# 📫 Contato
+
+- LinkedIn: www.linkedin.com/in/maxwell-gonçalves-ramos-9900b4412
+- GitHub: https://github.com/maxwell-g-ramos
